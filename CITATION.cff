@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this archive, please cite it as below."
+title: "Code and result tables for: When can prevalence estimates of AI-generated images be trusted?"
+type: software
+authors:
+  - family-names: Sugiantoro
+    given-names: Bambang
+    affiliation: "UIN Sunan Kalijaga, Yogyakarta, Indonesia"
+    email: bambang.sugiantoro@uin-suka.ac.id
+  - family-names: Solekhudin
+    given-names: Imam
+license: MIT
+repository-code: "https://github.com/bambangsugiantoro/n26-ai-image-prevalence-audit"
